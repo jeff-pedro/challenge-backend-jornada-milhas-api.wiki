@@ -1,5 +1,3 @@
-# Installation Guide
-
 ## Prerequisites
 
 * [Node.js v22.11.0](https://nodejs.org/en/download)
