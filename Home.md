@@ -19,7 +19,7 @@ This repository contains the official documentation for the **Jornada Milhas API
 5. **[Technologies Used](#hammer_and_wrench-technologies-used)**  
    A list of tools and frameworks used in the project.
 
-6. **[Contact](#open_mailbox_with_raised_flag-contact)**  
+6. **[Contact](#mailbox_with_mail-contact)**  
    Stay in touch with the author.
 
 <!-- 5. **[Contributing](#contributing)**  
@@ -64,7 +64,7 @@ For the complete list, see [Technologies](Technologies).
 
 We welcome contributions! If you’d like to contribute to this project, check out our [Contributing Guidelines](Contributing). -->
 
-## :open_mailbox_with_raised_flag: **Contact**
+## :mailbox_with_mail: **Contact**
 
 - Author: [Jefferson Santos](https://jefferson.sapituca.site)  
 - LinkedIn: [Jefferson Pedro](https://www.linkedin.com/in/jeffersonpedro)  
