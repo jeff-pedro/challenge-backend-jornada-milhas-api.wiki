@@ -162,8 +162,6 @@ Este módulo gerencia os usuários da aplicação, permitindo criar, listar, atu
 
 # Destinations
 
-**Descrição**
-
 Este módulo gerencia os destinos, permitindo criar, listar, atualizar e deletar destinos, além de buscar informações detalhadas de um destino.
 
 ---
@@ -314,3 +312,178 @@ Este módulo gerencia os destinos, permitindo criar, listar, atualizar e deletar
     "message": "Destination #uuid was deleted"
   }
   ```
+
+# Testimonials
+
+Este módulo gerencia os depoimentos da aplicação, permitindo criar, listar, atualizar e deletar depoimentos, além de buscar informações detalhadas de um depoimento específico.
+
+---
+
+### GET `/testimonials`
+
+**Descrição:** Lista todos os depoimentos.
+
+* **Resposta:**
+
+  * **Status:** 200 OK
+
+  * **Body:**
+
+    ```json
+    {
+      "data": [
+        {
+          "id": "uuid",
+          "userId": "uuid",
+          "testimonial": "Texto do depoimento",
+          "createdAt": "2025-01-01T00:00:00.000Z",
+          "updatedAt": "2025-01-01T00:00:00.000Z",
+          "deletedAt": null
+        }
+      ]
+    }
+    ```
+
+---
+
+### GET `/testimonials/:id`
+
+**Descrição:** Busca os detalhes de um depoimento específico.
+
+* **URL Params:**
+
+  * **id:** UUID do depoimento.
+
+* **Resposta:**
+
+  * **Status:** 200 OK
+
+  * **Body:**
+
+    ```json
+    {
+      "data": {
+        "id": "uuid",
+        "userId": "uuid",
+        "testimonial": "Texto do depoimento",
+        "createdAt": "2025-01-01T00:00:00.000Z",
+        "updatedAt": "2025-01-01T00:00:00.000Z",
+        "deletedAt": null
+      }
+    }
+    ```
+
+---
+
+### POST `/testimonials`
+
+**Descrição:** Cria um novo depoimento.
+
+* **Headers:**
+
+  `Content-Type: application/json`
+
+* **Body:**
+
+  ```json
+  {
+    "userId": "uuid",
+    "testimonial": "Texto do depoimento"
+  }
+  ```
+
+* **Resposta:**
+
+  * **Status:** 201 Created
+
+  * **Body:**
+
+    ```json
+    {
+      "data": {
+        "id": "uuid",
+        "userId": "uuid",
+        "testimonial": "Texto do depoimento",
+        "createdAt": "2025-01-01T00:00:00.000Z",
+        "updatedAt": "2025-01-01T00:00:00.000Z"
+      }
+    }
+    ```
+
+---
+
+### PATCH `/testimonials/:id`
+
+**Descrição:** Atualiza um depoimento existente.
+
+* **URL Params:**
+
+  * **id:** UUID do depoimento.
+
+* **Body:**
+
+  ```json
+  {
+    "testimonial": "Texto atualizado do depoimento"
+  }
+  ```
+
+* **Resposta:**
+
+  * **Status:** 200 OK
+
+  * **Body:**
+
+    ```json
+    {
+      "message": "Testimonial #uuid was updated"
+    }
+    ```
+
+---
+
+### DELETE `/testimonials/:id`
+
+**Descrição:** Remove um depoimento.
+
+* **URL Params:**
+
+  * **id:** UUID do depoimento.
+
+* **Resposta:**
+
+  * **Status:** 200 OK
+
+  * **Body:**
+
+    ```json
+    {
+      "message": "Testimonial #uuid was deleted"
+    }
+    ```
+
+---
+
+### GET `/testimonials/random`
+
+**Descrição:** Retorna 3 depoimentos aleatórios.
+
+* **Resposta:**
+
+  * **Status:** 200 OK
+
+  * **Body:**
+
+    ```json
+    {
+      "data": [
+        {
+          "id": "uuid",
+          "userId": "uuid",
+          "testimonial": "Texto do depoimento",
+          "createdAt": "2025-01-01T00:00:00.000Z",
+          "updatedAt": "2025-01-01T00:00:00.000Z"
+        },
+        ...
+      ]
+    }
