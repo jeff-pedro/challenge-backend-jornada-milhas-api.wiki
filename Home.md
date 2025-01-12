@@ -5,7 +5,7 @@ This repository contains the official documentation for the **Jornada Milhas API
 
 ## 📚 **Table of Contents**
 
-1. **[Introduction](#introduction)**  
+1. **[Introduction](#📝-introduction)**  
    Overview of the project and its purpose.
 
 2. **[About Challenge](#about-challenge)**  
@@ -32,7 +32,7 @@ The **Jornada Milhas API** is a backend service developed during the **Challenge
 
 This project simulates a travel destination recommendation platform where users can explore potential trips, share testimonials, and more.
 
-## About Challenge
+## 🪤 About Challenge
 
 To find out more about the Challenge Back-End, see [Challange Page](./About-Challenge).
 
