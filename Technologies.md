@@ -1,5 +1,3 @@
-# Technologies
-
 - **NodeJS**  
 - **NestJS**  
 - **TypeScript**  
