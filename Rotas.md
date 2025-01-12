@@ -1,6 +1,6 @@
 # Destinations
 
-## Descrição
+**Descrição**
 
 Este módulo gerencia os destinos, permitindo criar, listar, atualizar e deletar destinos, além de buscar informações detalhadas de um destino.
 
