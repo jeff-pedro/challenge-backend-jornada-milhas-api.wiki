@@ -34,7 +34,7 @@ DB_PASSWORD=""
 DB_NAME=""
 ```
 
-## Launching the Infrastructure (Optional)
+## Launching the Infrastructure (optional)
 
 Starting the database with `docker compose`
 
@@ -72,7 +72,7 @@ npm run test:cov
 ## Migrations
 
 ```bash
-# generate migration file
+# generate a migration file
 npm run typeorm migration:generate src/db/migration/[migration-name]
 
 # run migration
