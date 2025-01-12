@@ -14,7 +14,7 @@ This repository contains the official documentation for the **Jornada Milhas API
 3. **[Getting Started](#getting-started)**  
    Learn how to set up the project locally.
 
-4. **[API Documentation](#api-documentation)**  
+4. **[API Documentation](U+1F4D6#api-documentation)**  
    Explore the endpoints and their usage.
 
 5. **[Technologies Used](#technologies-used)**  
