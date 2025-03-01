@@ -46,5 +46,3 @@ We welcome contributions! If you’d like to contribute to this project, check o
 - Author: [Jefferson Santos](https://jefferson.sapituca.site)  
 - LinkedIn: [Jefferson Pedro](https://www.linkedin.com/in/jeffersonpedro)  
 - Website: [Jornada Milhas](https://jornadamilhas.sapituca.site)
-
-This Wiki will be continuously updated to improve the user experience and provide more detailed insights into the project. Thank you for visiting! 😊
