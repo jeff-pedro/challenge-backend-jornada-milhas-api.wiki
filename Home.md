@@ -1,6 +1,6 @@
 ## Welcome to the **Jornada Milhas API** Wiki! 🌍✈️
 
-This repository contains the official documentation for the **Jornada Milhas API**, a Restful API for a fictional website that provides travel destination recommendations. Explore this Wiki to find detailed information about the project, its setup, and usage.
+This repository contains the official documentation for the **Jornada Milhas API**, a RESTful API for a fictional website that provides travel destination recommendations. Explore this Wiki to find detailed information about the project, its setup, and usage.
 
 ## 📝 **Introduction**
 
@@ -10,15 +10,18 @@ This project simulates a travel destination recommendation platform where users 
 
 ## 🪤 About Challenge
 
-To find out more about the Challenge Back-End, see [Challange Page](./About-Challenge).
+If you'd like to find out more about the Challenge Back-End, you can see [Challenge Page](./About-Challenge).
+
 
 ## 🚀 **Getting Started**
 
 To set up the project locally, follow the instructions in the [Installation Guide](Installation).
 
+
 ## 📖 **API Documentation**
 
 The API provides several endpoints to manage destinations, testimonials, and more. Detailed documentation for each module can be found [here](https://jornadamilhas-docker.onrender.com/api).  
+
 
 ## 🛠️ **Technologies Used**
 
@@ -31,6 +34,29 @@ This project leverages the following technologies:
 - **JWT** for authentication
 
 For the complete list, see [Technologies](Technologies).
+
+
+## 🏚️ Project Structure
+
+```bash
+src/
+├── modules/              # Main modules
+│   ├── auth/             # Authentication management
+│   ├── users/            # User management
+│   ├── destinations/     # Destination management
+│   ├── testimonials/     # Testimonial management
+│   └── photos/           # Photo management
+├── assets/               # Other files
+├── config/               # App and DB configurations
+├── resources/            # Shared resources
+└── database/             # Database files and migrations
+```
+
+## ⚙️ Supported Environments
+
+- **Development**: Local configuration with PostgreSQL
+- **Test**: SQLite in memory
+- **Production**: PostgreSQL with SSL
 
 <!--
 
