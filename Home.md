@@ -18,11 +18,7 @@ To set up the project locally, follow the instructions in the [Installation Guid
 
 ## 📖 **API Documentation**
 
-The API provides several endpoints to manage destinations, testimonials, and more. Detailed documentation for each module can be found here:  
-
-- [Users Endpoint](Routes#users)
-- [Destinations Endpoint](Routes#destinations)  
-- [Testimonials Endpoint](Routes#testimonials)  
+The API provides several endpoints to manage destinations, testimonials, and more. Detailed documentation for each module can be found [here](https://jornadamilhas-docker.onrender.com/api).  
 
 ## 🛠️ **Technologies Used**
 
