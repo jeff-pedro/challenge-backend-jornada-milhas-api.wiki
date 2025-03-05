@@ -1,7 +1,7 @@
 ## Backend
 - **NestJS** + TypeScript
-- **PostgreSQL** (Production)
-- **SQLite** (Development/Testing)
+- **PostgreSQL** (Development/Production)
+- **SQLite** (Testing)
 - **TypeORM** for ORM
 - **JWT** for authentication
 
