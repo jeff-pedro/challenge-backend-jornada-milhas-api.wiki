@@ -22,12 +22,13 @@ The API provides several endpoints to manage destinations, testimonials, and mor
 
 ## 🛠️ **Technologies Used**
 
-This project leverages the following technologies:  
+This project leverages the following technologies:
 
-- **NodeJS**  
-- **NestJS**  
-- **TypeScript**  
-- **TypeORM** ...
+- **NestJS** + **TypeScript**
+- **PostgreSQL** (Production)
+- **SQLite** (Dev/Tests)
+- **TypeORM** as ORM
+- **JWT** for authentication
 
 For the complete list, see [Technologies](Technologies).
 
