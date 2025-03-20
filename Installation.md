@@ -20,11 +20,17 @@ Create a `.env` file in the project’s root directory.
 touch .env
 ```
 
-Fill it with the configured database values and the Cohere API Key.
+Copy the content of .env-example to .env.
 
 ```bash
-# COHERE AI
-COHERE_API_KEY=""
+cat .env-example > .env
+``` 
+
+Fill it with the configured database values and the Gemini API Key.
+
+```bash
+# GEMINI AI
+GEMINI_API_KEY=""
 
 # DATABASE
 DB_HOST=""
@@ -39,8 +45,8 @@ DB_NAME=""
 Starting the database with `docker compose`
 
 ```bash
-cd ./challenge-backend-jornada-milhas
-docker compose up -d 
+docker compose up db -d
+docker compose up redis -d
 ```
 
 ## Running the App
