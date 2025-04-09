@@ -79,7 +79,7 @@ npm run test:cov
 
 ```bash
 # generate a migration file
-npm run typeorm migration:generate src/db/migration/[migration-name]
+npm run typeorm migration:generate src/database/migrations/[migration-name]
 
 # run migration
 npm run typeorm migration:run
